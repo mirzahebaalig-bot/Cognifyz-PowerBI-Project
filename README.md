@@ -1,7 +1,4 @@
  **Power BI Internship Project – Cognifyz Technologies**
-
- **“Where Data Meets Intelligence”**
-
 Welcome to my Power BI internship project completed at **Cognifyz Technologies**.
 This project helped me explore how data can tell real stories — in this case, understanding how people make investment decisions.
 

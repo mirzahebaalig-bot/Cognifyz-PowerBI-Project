@@ -1,11 +1,11 @@
  **Power BI Internship Project – Cognifyz Technologies**
 
- “Where Data Meets Intelligence”
+ **“Where Data Meets Intelligence”**
 
 Welcome to my Power BI internship project completed at **Cognifyz Technologies**.
 This project helped me explore how data can tell real stories — in this case, understanding how people make investment decisions.
 
-🌟 About Cognifyz Technologies:
+**🌟 About Cognifyz Technologies:**
 **Cognifyz Technologies** is a company that works in **data science, AI, and analytics**.
 They provide smart solutions and also offer internships that help students learn practical data skills.
 
@@ -13,7 +13,7 @@ During my internship, I worked on analyzing an **Investment Dataset** using **Po
 I completed **7 tasks**, each focused on a different part of data analysis - from exploration to visualization and insights.
 
 
-🧩 Project Overview:
+**🧩 Project Overview:**
 Here’s a short summary of what each task was about 👇
 
 **Task 1: Data Exploration and Summary**
@@ -48,7 +48,7 @@ Here’s a short summary of what each task was about 👇
 
 
 
- 📊 Key Insights
+ 📊 **Key Insights**
 
 Here are the main findings from my overall analysis:
 
@@ -61,7 +61,7 @@ Here are the main findings from my overall analysis:
 
 
 
- 🧰 Tools and Skills Used
+🧰**Tools and Skills Used**
 
 * **Power BI** – For visualization, dashboards, and DAX functions.
 * **Microsoft Excel** – For data cleaning and preparation.
@@ -69,18 +69,28 @@ Here are the main findings from my overall analysis:
 **DAX (Data Analysis Expressions)** – For calculated measures, KPIs, and dynamic visuals .
 * **Analytical Thinking & Storytelling** – For presenting insights clearly.
 
+
+## 💼 Business Decisions & Recommendations  
+Based on the insights from the analysis, here are some **data-driven business decisions** and suggestions that could be made:  
+
+1. **Target Younger Investors (Aged 25–30):**  
+   Marketing campaigns can focus on this age group as they form the majority of investors and are more open to financial planning.  
+2. **Promote Medium-Term Investment Products (3–5 Years):**  
+   Since most investors prefer medium-term durations, businesses can introduce flexible plans or schemes with 3–5 year maturity options.  
+3. **Enhance Monthly Engagement Tools:**  
+   As investors monitor their portfolios monthly, financial firms can design monthly newsletters, dashboards, or app notifications to increase engagement.  
+4. **Leverage Financial Consultants and Media Partnerships:**  
+   Partnering with **financial consultants**, **newspapers**, and **magazines** can strengthen brand trust and reach, as these are key information sources.  
+5. **Personalized Advisory Services:**  
+   Offer personalized investment advice based on gender and objective insights — for example, suggesting equity plans for growth-focused males and gold or deposits for security-oriented female investors.  
+6. **Educate Investors on Diversification:**  
+   As PPF and Fixed Deposits dominate, companies can educate clients about diversification and promote mutual funds and equities for better long-term returns.  
+7. **Product Development:**  
+   Develop **Capital Appreciation-focused** investment products as this is the most common investment motive among respondents.  
+
+These recommendations show how Power BI insights can directly influence **marketing, product design, and client engagement strategies**.  
+
 ---
-
-
-## 🧾 My Learnings
-
-* How to create and format dashboards in Power BI.
-* How to use data storytelling to present insights.
-* Improved understanding of **investment behavior** and analytics.
-* Gained confidence in **data visualization and DAX**.
-
----
-
 
 👩‍💼 **About Me**
 
